@@ -1,0 +1,8 @@
+# config.py - настройки бота для PythonAnywhere
+
+TELEGRAM_TOKEN = "8550799678:AAEysie3JeLbwujzqu6Zh5wB0OwRDI541Ys"
+ADMIN_ID = "7635442416"
+ADMIN_CHAT_ID = "7635442416"
+MIN_BET = 1
+MAX_BET = 10000
+MIN_WITHDRAWAL = 500
